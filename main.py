@@ -1,7 +1,7 @@
 import joblib
 import pandas as pd
-from fastapi import FastAPI
-from fastapi.responses import HTMLResponse
+from fastapi import FastAPI # type: ignore
+from fastapi.responses import HTMLResponse # type: ignore
 from pydantic import BaseModel, Field
 
 app = FastAPI(
